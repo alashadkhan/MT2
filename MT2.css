@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding: 15px 20px;
+    background-color: #f2f6fb;
+    color: #25384d;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 15px;
+}
+
+.container {
+    width: 900px;
+    margin: 0 auto;
+    padding: 4px;
+    background-color: #ffffff;
+    border: 4px solid #244e7a;
+    border-radius: 14px;
+}
+
+.header {
+    padding: 14px 24px;
+    background-color: #0b2d55;
+    border-radius: 10px;
+}
+
+.header h1 {
+    color: #ffffff;
+    font-size: 30px;
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.subtitle {
+    margin: 7px 0 10px;
+    padding: 0 24px;
+    color: #41566d;
+    font-size: 16px;
+    word-spacing: 2px;
+}
+
+.registration-form {
+    width: 636px;
+    margin: 0 auto 24px;
+}
+
+.form-card {
+    padding: 16px 56px 16px 48px;
+    background-color: #f8fbff;
+    border: 2px solid #c7d8ea;
+    border-radius: 12px;
+}
+
+.form-card h2 {
+    margin-bottom: 12px;
+    color: #0b2d55;
+    font-size: 24px;
+    letter-spacing: 2px;
+    line-height: 1.2;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.field-label {
+    width: 160px;
+    margin-right: 20px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+.row > input,
+.row > textarea {
+    flex: 1;
+    height: 30px;
+    padding: 0 12px;
+    background-color: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    border: 2px solid #9eb6ce;
+    border-radius: 5px;
+}
+
+.row > textarea {
+    padding: 4px 12px;
+    line-height: 18px;
+    resize: none;
+}
+
+.row > input::placeholder,
+.row > textarea::placeholder {
+    color: #78899a;
+}
+
+.select-box,
+.radio-group,
+.file-box {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    height: 30px;
+    padding: 0 12px;
+    background-color: #ffffff;
+    color: #78899a;
+    font-size: 14px;
+    border: 2px solid #9eb6ce;
+    border-radius: 5px;
+}
+
+.select-box {
+    padding: 0 6px;
+}
+
+.select-box select {
+    height: 24px;
+    padding: 0 2px;
+    background-color: #ffffff;
+    color: #78899a;
+    font-family: inherit;
+    font-size: 14px;
+    border: none;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    margin-right: 16px;
+}
+
+.radio-group input {
+    margin-right: 5px;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.file-box {
+    cursor: pointer;
+}
+
+.button-row {
+    display: flex;
+    justify-content: center;
+    margin-top: -18px;
+    padding-left: 204px;
+}
+
+.btn {
+    height: 36px;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.submit-btn {
+    width: 112px;
+    background-color: #1675d1;
+}
+
+.reset-btn {
+    width: 88px;
+    margin-left: 18px;
+    background-color: #596b7e;
+}
